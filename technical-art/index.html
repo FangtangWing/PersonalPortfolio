@@ -2,61 +2,67 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4f4ee">
-  <meta name="description" content="Xiaolan Ji’s technical art portfolio, exploring rendering, procedural environments and real-time effects.">
-  <title>Xiaolan Ji — Technical Art</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;display=swap">
-  <link rel="stylesheet" href="./style.css">
-  <script src="./site.js" defer></script>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#e9e7df">
+  <meta name="description" content="Xiaolan Ji’s technical art portfolio. An index of rendering, procedural environments and real-time effects.">
+  <title>Xiaolan Ji / Technical Art</title>
+  <link rel="preload" href="./type/barlow-condensed-black.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./style.css?v=print2">
+  <script src="./site.js?v=print2" defer></script>
 </head>
 <body id="top">
-  <a class="skip" href="#work">Skip to work</a>
-  <header class="header wrap">
-    <a class="brand" href="#top"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Xiaolan Ji</a>
-    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="https://github.com/FangtangWing">GitHub</a></nav>
+  <a href="#work" class="skip">Skip to project index</a>
+  <header class="masthead frame">
+    <a href="#top" class="identity"><b class="monogram" aria-hidden="true">X/J</b><span>XIAOLAN JI <small lang="zh">季小岚</small></span></a>
+    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a class="contact-link" href="mailto:xiaolanj_0309@163.com">Contact</a></nav>
   </header>
   <main>
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="intro">
-        <p class="eyebrow"><span class="rule"></span>Technical art portfolio</p>
-        <h1 id="hero-title">Xiaolan <em>Ji.</em></h1>
-        <p class="role">Technical artist &amp; <br>graphics programmer.</p>
-        <p class="bio">I study Games at the University of Utah. I explore how light, procedural systems and real-time effects shape the look of a game.</p>
-        <a class="browse" href="#work">Explore selected work</a>
+    <section class="cover frame" aria-labelledby="cover-title">
+      <div class="cover-composition" aria-hidden="true">
+        <div class="field-screen"></div>
+        <div class="axis"></div>
+        <div class="ink-plane"></div>
+        <img class="sculpture" src="./media/fracture.webp" width="1240" height="940" alt="" fetchpriority="high">
+        <div class="crop crop-a"></div><div class="crop crop-b"></div>
       </div>
-      <div class="feature">
-        <button id="featured-open" class="feature-art" data-project="0" aria-label="View rendering placeholder"><img id="featured-image" src="./media/surface.png" width="960" height="720" alt="Abstract turquoise wireframe surface on a dark background"><span class="stamp">Placeholder</span></button>
-        <div class="viewer-bar">
-          <div aria-live="polite"><span class="eyebrow">Featured preview</span><strong id="featured-title">Rendering</strong></div>
-          <div class="switcher" role="group" aria-label="Choose featured preview">
-            <button type="button" aria-label="Show rendering preview" aria-pressed="true" data-slide="0">01</button>
-            <button type="button" aria-label="Show procedural environments preview" aria-pressed="false" data-slide="1">02</button>
-            <button type="button" aria-label="Show real-time effects preview" aria-pressed="false" data-slide="2">03</button>
-          </div>
+      <div class="cover-copy">
+        <p class="kicker"><i aria-hidden="true"></i> Artist portfolio</p>
+        <h1 id="cover-title"><span>Technical</span> <span class="art-word">Art<span class="print-period">.</span></span></h1>
+        <div class="cover-intro">
+          <p>I'm Xiaolan Ji. I explore rendering, procedural environments and real-time effects for games.</p>
+          <a class="index-link" href="#work">View project index</a>
+        </div>
+      </div>
+      <p class="cover-caption"><i aria-hidden="true"></i> Cover study / Placeholder</p>
+    </section>
+    <section id="work" class="work frame" aria-labelledby="work-title">
+      <div class="section-heading"><h2 id="work-title">Project <span>index</span></h2><p class="section-label">Three project placeholders</p></div>
+      <div class="catalog">
+        <div class="proof">
+          <button type="button" id="featured-open" class="image-button" data-project="0" aria-label="Open rendering placeholder">
+            <img id="featured-image" src="./media/surface.png" width="960" height="720" alt="A teal wireframe knot against a dark field" loading="lazy">
+            <span class="open-label">Open preview <i aria-hidden="true">+</i></span>
+          </button>
+          <p class="proof-caption" aria-live="polite"><span id="featured-title">Rendering</span><span>Placeholder</span></p>
+        </div>
+        <div class="entries" role="group" aria-label="Choose a project preview">
+          <button type="button" class="entry" data-slide="0" aria-pressed="true"><span class="entry-no">01</span><span class="entry-title">Rendering</span><span class="selector" aria-hidden="true"></span></button>
+          <button type="button" class="entry" data-slide="1" aria-pressed="false"><span class="entry-no">02</span><span class="entry-title">Procedural <br>environments</span><span class="selector" aria-hidden="true"></span></button>
+          <button type="button" class="entry" data-slide="2" aria-pressed="false"><span class="entry-no">03</span><span class="entry-title">Real-time effects</span><span class="selector" aria-hidden="true"></span></button>
         </div>
       </div>
     </section>
-    <section id="work" class="work wrap" aria-labelledby="work-title">
-      <div class="section-head"><h2 id="work-title">Selected <em>work.</em></h2><span class="section-note">Project previews</span></div>
-      <div class="grid">
-        <button type="button" class="card" data-project="0"><span class="thumb"><img src="./media/surface.png" width="960" height="720" alt="" loading="lazy"></span><span class="card-meta">Project placeholder</span><strong>Rendering</strong></button>
-        <button type="button" class="card" data-project="1"><span class="thumb"><img src="./media/terrain.png" width="960" height="720" alt="" loading="lazy"></span><span class="card-meta">Project placeholder</span><strong>Procedural environments</strong></button>
-        <button type="button" class="card" data-project="2"><span class="thumb"><img src="./media/particles.png" width="960" height="720" alt="" loading="lazy"></span><span class="card-meta">Project placeholder</span><strong>Real-time effects</strong></button>
+    <section id="about" class="about" aria-labelledby="about-title">
+      <div class="about-layout frame">
+        <h2 id="about-title">About<span>.</span></h2>
+        <div class="about-copy"><p>I'm Xiaolan Ji <span lang="zh">（季小岚）</span>, a Games student at the University of Utah. I’m interested in how an image comes together, from the light on a single surface to the rules that shape a whole environment.</p>
+        <div class="contact"><a href="mailto:xiaolanj_0309@163.com">Email me</a><a href="https://github.com/FangtangWing">GitHub profile</a></div></div>
       </div>
     </section>
-    <section id="about" class="about wrap" aria-labelledby="about-title">
-      <h2 id="about-title">About <em>me.</em></h2>
-      <div><p>I'm Xiaolan Ji <span lang="zh">（季小岚）</span>, a Games student at the University of Utah with an interest in technical art and environment art.</p>
-      <p>I like moving between an image and the systems that produce it, from a shader's response to light to the rules that shape a landscape.</p>
-      <div class="contact"><a href="mailto:xiaolanj_0309@163.com">Email me</a><a href="https://github.com/FangtangWing">GitHub profile</a></div></div>
-    </section>
   </main>
-  <footer class="footer wrap"><span>Xiaolan Ji · Technical art</span><a href="#top">Back to top</a></footer>
+  <footer class="footer frame"><span>Xiaolan Ji / Technical art</span><a href="#top">Back to top</a></footer>
   <dialog id="detail" aria-labelledby="detail-title">
-    <div class="dialog-head"><span class="eyebrow">Project preview</span><button id="close" type="button" aria-label="Close preview">Close</button></div>
+    <div class="dialog-head"><span>Project placeholder</span><button id="close" type="button">Close <b aria-hidden="true">×</b></button></div>
     <img id="detail-image" width="960" height="720" alt="">
     <div class="dialog-copy"><h2 id="detail-title"></h2><p id="detail-copy"></p></div>
   </dialog>
